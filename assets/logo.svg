@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="noir-logo-title">
+  <title id="noir-logo-title">Kadeřnický salon NOIR — Hair point</title>
+  <defs>
+    <!-- Top arc path: left to right along upper semicircle -->
+    <path id="noir-top-arc" d="M 42,120 A 78,78 0 0,1 198,120" />
+    <!-- Bottom arc path: left to right along lower semicircle (keeps text upright) -->
+    <path id="noir-bottom-arc" d="M 40,126 A 80,80 0 0,0 200,126" />
+  </defs>
+  <circle cx="120" cy="120" r="115" fill="#FFFFFF" stroke="#D8D6D2" stroke-width="2.5" />
+  <text font-family="'Jost', 'Futura', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#111111" letter-spacing="1.2">
+    <textPath href="#noir-top-arc" startOffset="50%" text-anchor="middle">Kadeřnický salon</textPath>
+  </text>
+  <text x="120" y="135" font-family="'Jost', 'Futura', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#111111" text-anchor="middle" letter-spacing="3">NOIR</text>
+  <text font-family="'Jost', 'Futura', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#111111" letter-spacing="1.8">
+    <textPath href="#noir-bottom-arc" startOffset="50%" text-anchor="middle">Hair point</textPath>
+  </text>
+</svg>
